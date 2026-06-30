@@ -3,13 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="石室锦官算力高中 — 基于Loop Engineering的多层级Agent教育生态系统架构图。融合Anthropic四文档精华，华为Ascend本地部署方案。">
-  <meta property="og:title" content="石室锦官算力高中 — AI Agent教育生态架构">
-  <meta property="og:description" content="Loop Engineering · Maker-Checker · 六原语 · 3-Tier Agent · 华为Ascend · 校园节律">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://raw.githubusercontent.com/bitcoin2000/shishi-jinguan-architecture/main/preview.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2310b981'/><text x='16' y='22' text-anchor='middle' fill='white' font-size='18' font-weight='bold'>锦</text></svg>">
   <title>石室锦官算力高中 — Loop Engineering Agent 生态</title>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
@@ -69,65 +62,16 @@
     .card li { margin-bottom: 0.35rem; }
     .footer { text-align: center; margin-top: 1.5rem; color: #94a3b8; font-size: 0.75rem; }
     .source-tag { font-size: 0.62rem; color: #94a3b8; font-style: italic; }
-
-    @media (max-width: 768px) {
-      body { padding: 1rem 0.5rem 2rem; }
-      h1.page-title { font-size: 1.1rem; }
-      .subtitle { font-size: 0.7rem; margin-left: 0; display: block; }
-      .header-row { gap: 0.4rem; }
-      .badge { font-size: 0.55rem; padding: 1px 5px; }
-      .diagram-container { padding: 0.5rem; border-radius: 0.5rem; }
-      .cards { grid-template-columns: 1fr; gap: 0.5rem; }
-      .card { padding: 0.75rem; }
-      .card h3 { font-size: 0.75rem; }
-      .card li { font-size: 0.7rem; }
-      .footer { font-size: 0.65rem; }
-    }
-  
   </style>
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex, nofollow, noarchive">
 </head>
 <body>
-
-<div id="pwd-gate" style="position:fixed;top:0;left:0;width:100%;height:100%;background:#f8fafc;z-index:99999;
-  display:flex;align-items:center;justify-content:center;font-family:'Noto Sans SC','JetBrains Mono',monospace;">
-  <div style="background:white;padding:2.5rem;border-radius:1rem;box-shadow:0 4px 24px rgba(0,0,0,0.1);
-    text-align:center;max-width:380px;width:90%;">
-    <div style="font-size:2rem;margin-bottom:0.5rem;">🔐</div>
-    <h2 style="color:#0f172a;font-size:1.1rem;margin-bottom:0.3rem;">石室锦官算力高中</h2>
-    <p style="color:#64748b;font-size:0.8rem;margin-bottom:1.25rem;">架构图 · 受限访问 · 请输入密码</p>
-    <input type="password" id="pw" placeholder="访问密码"
-      style="width:100%;padding:10px 14px;border:2px solid #e2e8f0;border-radius:8px;font-size:0.9rem;
-      outline:none;text-align:center;font-family:inherit;"
-      onkeydown="if(event.key==='Enter')unlock()" autofocus>
-    <button onclick="unlock()"
-      style="margin-top:0.75rem;width:100%;padding:10px;background:#10b981;color:white;border:none;
-      border-radius:8px;font-size:0.9rem;font-weight:600;cursor:pointer;font-family:inherit;">
-      进入架构图</button>
-    <p id="pe" style="color:#ef4444;font-size:0.75rem;margin-top:0.5rem;display:none;">密码错误</p>
-  </div>
-</div>
-<script>
-async function unlock(){
-  var pw=document.getElementById('pw').value;
-  var enc=new TextEncoder().encode(pw);
-  var hash=await crypto.subtle.digest('SHA-256',enc);
-  var hex=Array.from(new Uint8Array(hash)).map(b=>b.toString(16).padStart(2,'0')).join('');
-  if(hex==='ae4954fd87a987c38b3834be59c70e7b03c0e8fc801b405f5128fd05de76e5d4'){
-    document.getElementById('pwd-gate').style.display='none';
-  }else{
-    document.getElementById('pe').style.display='block';
-    document.getElementById('pw').value='';
-  }
-}
-</script>
-
   <div class="container">
 
     <div class="header">
       <div class="header-row">
         <div class="pulse-dot"></div>
-        <h1 class="page-title">石室锦官算力高中 — Loop Engineering Agent 教育生态</h1>
+        <h1>石室锦官算力高中 — Loop Engineering Agent 教育生态</h1>
         <span class="badge badge-indigo">Loop Engineering</span>
         <span class="badge badge-emerald">Agent Skills</span>
         <span class="badge badge-amber">Cadences</span>
